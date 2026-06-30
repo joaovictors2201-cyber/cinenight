@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CINENIGHT 🎬</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🍿 CINENIGHT</h1>
+    <p class="subtitle">Escolha o filme da noite</p>
+  </header>
+
+  <main>
+    <section id="search-section">
+      <form id="search-form">
+        <input type="text" id="search-input" placeholder="Buscar filme... (ex: Duna)" autocomplete="off" required>
+        <button type="submit">Buscar</button>
+      </form>
+      <div id="results" class="movie-grid"></div>
+    </section>
+
+    <section id="selection-section" class="hidden">
+      <button id="back-btn" class="link-btn">&larr; voltar para a busca</button>
+      <div id="movie-detail"></div>
+
+      <form id="order-form">
+        <h2>Monte sua sessão</h2>
+
+        <fieldset>
+          <legend>Pipoca</legend>
+          <div class="option-group">
+            <label><input type="radio" name="popcornFlavor" value="doce" required> Doce</label>
+            <label><input type="radio" name="popcornFlavor" value="salgada"> Salgada</label>
+          </div>
+          <div class="option-group">
+            <label><input type="radio" name="popcornSize" value="pequena" required> Pequena</label>
+            <label><input type="radio" name="popcornSize" value="media"> Média</label>
+            <label><input type="radio" name="popcornSize" value="grande"> Grande</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Bebida</legend>
+          <div class="option-group">
+            <label><input type="radio" name="drink" value="refri" required> Refrigerante</label>
+            <label><input type="radio" name="drink" value="alcoolico"> Alcoólico</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Horário da sessão</legend>
+          <div class="option-group">
+            <label><input type="radio" name="time" value="20h00" required> 20h00</label>
+            <label><input type="radio" name="time" value="21h00"> 21h00</label>
+            <label><input type="radio" name="time" value="22h00"> 22h00</label>
+          </div>
+        </fieldset>
+
+        <button type="submit">Confirmar sessão 🎟️</button>
+      </form>
+    </section>
+
+    <section id="ticket-section" class="hidden">
+      <div id="ticket"></div>
+      <button id="new-session-btn">Nova sessão</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
